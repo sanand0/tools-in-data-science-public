@@ -137,7 +137,7 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Week-6                                                   | **GA6**        |      — | Wed 25 Nov          | Mon 07 Dec          |
 | Week-7                                                   | **GA7**        |      — | Wed 02 Dec          | Mon 14 Dec          |
 | Week-8                                                   | **GA8**        |      — | Wed 09 Dec          | Mon 21 Dec          |
-| Remote Online Exam                                       | **ROE**        |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
 | Final end-term (in-person)                               | **F**          |    20% | Sun 10 Jan 2027     | Sun 10 Jan 2027     |
 
 [GA0]: https://exam.sanand.workers.dev/tds-2026-09-ga0
@@ -147,6 +147,7 @@ These dates are **tentative** and may change. Check this page for updates. All d
 [GA4]: https://exam.sanand.workers.dev/tds-2026-09-ga4
 [GA5]: https://exam.sanand.workers.dev/tds-2026-09-ga5
 [P1]:https://exam.sanand.workers.dev/tds-2026-09-p1
+[RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
 [hard]: https://discourse.onlinedegree.iitm.ac.in/t/roe-prep-discussion-thread-tds-may-2025/181581/25
 [roe-2026-01]: https://exam.sanand.workers.dev/tds-2026-01-roe
 
