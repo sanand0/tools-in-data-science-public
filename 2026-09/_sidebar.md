@@ -122,17 +122,48 @@
 </details>
 
 <details class="tds-week">
-<summary>Week 7</summary>
+<summary>Week 7: Security, from the Web Up</summary>
 
 - [Overview](week-7/README.md)
+- [Rules of Engagement](week-7/00-rules-of-engagement.md)
+- [Lab Setup](week-7/01-lab-setup.md)
+- [OWASP Top 10 (2025)](week-7/02-owasp-top-10-2025.md)
+- [Injection & XSS](week-7/03-injection-and-xss.md)
+- [Access Control, IDOR, SSRF, CSRF](week-7/04-access-control-idor-ssrf-csrf.md)
+- [Authentication, Sessions & JWT](week-7/05-authentication-sessions-jwt.md)
+- [Cryptography & TLS](week-7/06-cryptography-and-tls.md)
+- [Secrets Management](week-7/07-secrets-management.md)
+- [Dependency Security & SBOMs](week-7/08-dependency-security-sbom.md)
+- [Bug Bounties](week-7/09-bug-bounty.md)
+- [Privacy Basics](week-7/10-privacy-basics.md)
 
+<div class="tds-link">
+
+[Lab 1: Web bugs on Juice Shop](labs/week-7/01-web-bugs-juice-shop.md)
+[Lab 2: Authentication & cryptography](labs/week-7/02-auth-and-crypto.md)
+[Lab 3: Secrets & supply chain](labs/week-7/03-secrets-and-supply-chain.md)
+[Lab 4: Write a bug report](labs/week-7/04-write-a-bug-report.md)
+
+</div>
 </details>
 
 <details class="tds-week">
-<summary>Week 8</summary>
+<summary>Week 8: AI Security & Agent Engineering</summary>
 
 - [Overview](week-8/README.md)
+- [Prompt Injection & the Lethal Trifecta](week-8/01-prompt-injection-and-lethal-trifecta.md)
+- [MCP & Tool Security](week-8/02-mcp-and-tool-security.md)
+- [Agent Standards: Skills, MCP & A2A](week-8/03-agent-standards.md)
+- [Tracing & Evals](week-8/04-tracing-and-evals.md)
+- [Long-Horizon Agents](week-8/05-long-horizon-agents.md)
+- [Watch List](week-8/06-watch-list.md)
 
+<div class="tds-link">
+
+[Lab 1: Attack a vulnerable agent](labs/week-8/01-attack-a-vulnerable-agent.md)
+[Lab 2: Break it, then trace it](labs/week-8/02-break-it-then-trace-it.md)
+
+</div>
 </details>
 
 <div class="tds-link">
