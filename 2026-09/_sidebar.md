@@ -122,9 +122,15 @@
 </details>
 
 <details class="tds-week">
-<summary>Week 7</summary>
+<summary>Week 7: Agentic Organization</summary>
 
-- [Overview](week-7/README.md)
+- [Agentic Organization](week-7/agentic-organization.md)
+- [Delegating to One Agent](week-7/delegating-to-agents.md)
+- [Agent Loops: Ralph](week-7/agent-loops.md)
+- [Self-Improving Loops](week-7/self-improving-loops.md)
+- [Sub-Agents](week-7/sub-agents.md)
+- [Agent Teams & Swarms](week-7/agent-swarms.md)
+- [Shared Memory & Coordination](week-7/swarm-memory.md)
 
 </details>
 
