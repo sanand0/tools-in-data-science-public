@@ -115,9 +115,15 @@
 </details>
 
 <details class="tds-week">
-<summary>Week 6</summary>
+<summary>Week 6: Agentic Organization</summary>
 
-- [Overview](week-6/README.md)
+- [Agentic Organization](week-6/agentic-organization.md)
+- [Delegating to One Agent](week-6/delegating-to-agents.md)
+- [Agent Loops: Ralph](week-6/agent-loops.md)
+- [Self-Improving Loops](week-6/self-improving-loops.md)
+- [Sub-Agents](week-6/sub-agents.md)
+- [Agent Teams & Swarms](week-6/agent-swarms.md)
+- [Shared Memory & Coordination](week-6/swarm-memory.md)
 
 </details>
 
