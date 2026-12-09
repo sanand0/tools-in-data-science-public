@@ -134,7 +134,7 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Week-4                                                   | [**GA4**][GA4] |      — | Wed 04 Nov          | Sun 15 Nov, 11:59 PM |
 | Week-5                                                   | [**GA5**][GA5] |      — | Mon 16 Nov          | Fri 27 Nov, 11:59 PM |
 | Project 2                                                | [**P2**][P2]   |    20% | Wed 02 Dec          | Mon 21 Dec          |
-| Week-6                                                   | **GA6**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+| Week-6                                                   | [**GA6**][GA6] |      — | Wed 09 Dec          | Mon 21 Dec          |
 | Week-7                                                   | **GA7**        |      — | Wed 09 Dec          | Mon 21 Dec          |
 | Week-8                                                   | **GA8**        |      — |                     | Mon 28 Dec          |
 | Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
@@ -146,7 +146,8 @@ These dates are **tentative** and may change. Check this page for updates. All d
 [GA3]: https://exam.sanand.workers.dev/tds-2026-09-ga3
 [GA4]: https://exam.sanand.workers.dev/tds-2026-09-ga4
 [GA5]: https://exam.sanand.workers.dev/tds-2026-09-ga5
-[P1]:https://exam.sanand.workers.dev/tds-2026-09-p1
+[GA6]: https://exam.sanand.workers.dev/tds-2026-09-ga6
+[P1]: https://exam.sanand.workers.dev/tds-2026-09-p1
 [P2]: https://t.me/tdsiitmbot
 [RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
 [hard]: https://discourse.onlinedegree.iitm.ac.in/t/roe-prep-discussion-thread-tds-may-2025/181581/25
