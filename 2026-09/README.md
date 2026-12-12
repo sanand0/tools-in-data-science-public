@@ -2,6 +2,8 @@
 
 [Tools in Data Science](https://study.iitm.ac.in/ds/course_pages/BSSE2002.html) is a diploma level data science course at IIT Madras.
 
+[Privacy policy for TDS assessment and sign-in tools](/privacy/).
+
 **It bridges the gap between theory and real-world implementation**. Specifically: you'll learn what tools data scientists actually use and how.
 
 **It prepares you for AI**. AI is rapidly changing how data science works. You'll practice using AI to learn, execute, and explain data science tasks.
