@@ -137,7 +137,7 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Week-5                                                   | [**GA5**][GA5] |      — | Mon 16 Nov          | Fri 27 Nov, 11:59 PM |
 | Project 2                                                | [**P2**][P2]   |    20% | Wed 02 Dec          | Mon 21 Dec          |
 | Week-6                                                   | [**GA6**][GA6] |      — | Wed 09 Dec          | Mon 21 Dec          |
-| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Mon 26 Dec          |
+| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Sat 26 Dec          |
 | Week-8                                                   | **GA8**        |      — |                     | Mon 28 Dec          |
 | Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
 | Final end-term (in-person)                               | **F**          |    20% | Sun 10 Jan 2027     | Sun 10 Jan 2027     |
