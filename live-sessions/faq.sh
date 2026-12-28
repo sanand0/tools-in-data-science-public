@@ -204,7 +204,7 @@ main() {
       # Process the chunk with the LLM.
       local chunk_tmp
       chunk_tmp=$(mktemp "$OUTPUT_DIR/$(basename "${audio_path%.opus}").XXXXXX")
-      if ! llm -m gemini-2.5-flash --system "$system_prompt" -a "$chunk_path" < /dev/null > "$chunk_tmp"; then
+      if ! llm -m gemini-3.5-flash-lite --system "$system_prompt" -a "$chunk_path" < /dev/null > "$chunk_tmp"; then
         echo "LLM failed for ${video_id} part ${part_index}" >&2
         rm -f "$chunk_tmp"
         continue
