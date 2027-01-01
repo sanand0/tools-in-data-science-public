@@ -205,6 +205,7 @@ or within your organization or even within your phones.
 - Semi-structured data has a flexible schema: JSON, HTML, Email
 - Unstructured data has no schema: Text, Images, Audio, Video
 - [DBF opener](https://www.dbfopener.com/)
+- [DBF Viewer](https://streams.dbconvert.com/dbf-viewer): open a DBF table in the browser without uploading it, and query it with SQL
 - [MapShaper lets you view Shapefiles](https://mapshaper.org/)
 
 ## Types of values
